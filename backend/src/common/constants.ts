@@ -1,0 +1,3 @@
+export const MIN_WALLET_BALANCE_FCFA = 500;
+export const LOTTERY_SINGLE_AMOUNT_FCFA = 500;
+export const LOTTERY_ALL_AMOUNT_FCFA = 2000;
